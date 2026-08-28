@@ -40,10 +40,8 @@
 ## ⚙️ Installation
 
 ```bash
-# 1. Clone / navigate to the tool directory
-cd /path/to/phantomdroid
-# or
-git clone https://github.com/psychohackers/PhantomDroid.git
+# 1. Clone 
+git clone https://github.com/adrien-menyomo/PhantomDroid-V2.git
 
 # 2. Create a virtual environment
 python3 -m venv venv
